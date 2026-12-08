@@ -7,7 +7,7 @@ I work on **sensor fusion, intelligent perception, computer vision, and embedded
 - 🔭 Research: multimodal 3D perception (LiDAR + camera) under adverse weather
 - 🛠 Hands-on with embedded hardware: ESP32 / nRF52840, BLE, KiCad PCB design
 - 🌍 Exchange student at FH Kufstein Tirol, Austria (2026)
-- 📫 Contact: <!-- 填入你想公開的 email 或 LinkedIn -->
+- 📫 Contact: helen.hui.yuan@gmail.com<!-- 填入你想公開的 email 或 LinkedIn -->
 
 ---
 
